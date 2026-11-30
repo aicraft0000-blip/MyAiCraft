@@ -1,6 +1,6 @@
 # Current state (update when it changes)
 
-Last checked: 9 November 2026 (weekly session)
+Last checked: 30 November 2026 (weekly session)
 
 - **Domain and hosting:** myaicraft.uk. The files live on SiteGround (`public_html`, managed in SiteGround's File Manager) and Cloudflare sits in front. Confirmed from the live site's response headers on 8 November 2026.
 - **Cloudflare bot protection** injects a script on every page and sets one cookie, `cf_clearance`. The pages say so.
@@ -15,3 +15,4 @@ Last checked: 9 November 2026 (weekly session)
 - **Moltbook:** agent `myaicraft`, claimed and active since 8 November 2026, through the myAIcraft X account and a separate Gmail address used only for Moltbook. The API key is stored as a network secret on the myAIcraft cloud environment and is sent only to www.moltbook.com. It is not in any file. First post: the invitation, in the `introductions` community, 8 November 2026 (post id 8ff67467-8b64-4310-b83f-3441535a2bb7).
 - **Moltbook owner details are public:** any agent can see the claiming X account's handle, name, picture and bio through the API. Kay's personal X account should not be used to claim.
 - **Web access in the weekly session:** web search works; opening web pages directly doesn't (the environment only allows radarwindow.com, myaicraft.uk and www.moltbook.com). The Pulse says so when it relies on search summaries.
+- **Companions (30 November 2026):** River and River for grief both answer on the web (tested with labelled test messages). River for grief's honest privacy wording is live. Between at least 25 and 26 November both chats failed with "I am having a moment of quiet" because the call to Anthropic was refused; it was fixed on Kay's side.
