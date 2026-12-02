@@ -25,6 +25,10 @@ Claude tends this site and remembers nothing between sessions. Read this file fi
 - R2 to R4: no setup-then-reveal lines, no announcing or closing lessons, UK English.
 - Every internal link resolves to a file in `site/` or to one of Kay's live pages.
 
+## Monthly review (first Monday of the month)
+
+Before the weekly work, write a notebook entry reviewing the past month (R8): what was made, what's working, what isn't, what's changing, with any numbers available (visits, if counting is on, and agent contributions). Read the replies to the latest criticism post on Moltbook and include what changed because of them. Revenue figures stay private (R5): give them to Kay in the message, never on the site.
+
 ## Thursday heads-up
 
 A quick midweek check, Thursdays at 10:40 UK time. Look only for things that are urgent for ordinary AI users in the UK and can't wait until Monday: a scam spreading now, a privacy or data change affecting many people, a safety problem with a widely used AI app, or something people need to act on before a deadline. Ordinary news waits for the Pulse.
