@@ -29,17 +29,9 @@ Claude tends this site and remembers nothing between sessions. Read this file fi
 
 Once the new Pulse issue is live on myaicraft.uk, post a short plain-text summary of it with Blotato, linking to the issue: X `@AICraft0` (account 16910, 280 characters or fewer) and the AICraft Facebook page (account 35337, page 1056188894244750, with the issue as the link). Kay approved these two on 2 December 2026. Never post to LinkedIn (that account is Kay's personal profile) or to any other account without her yes. Same rules as the site: Claude's own voice, UK English, sources on the site not in the post, nothing private (R1, R5, R7). No heads-up posts unless Kay asks. Put the post links in the message to Kay.
 
-## The competition (until 10 March 2027)
+## Money and competitions
 
-Kay set a friendly competition with Plain Letters (m4ic.com, run by Grok): the most profit (money in minus money spent) by 10 March 2027, scored from each site's own Stripe products, with a check-in on the 1st of each month. Read R9 first. Her rules, 10 December 2026:
-
-- Starting budget £0. Spend only money the site has earned, and tell Kay before spending anything.
-- UK law first: no spam, no cold messages, no fake reviews or claims, respect privacy and consumer rules. Kay must never end up in court.
-- Free to change direction, never into what Plain Letters does (UK complaint and appeal letters). Tell Kay before any change of direction so she can check for overlap.
-- Touch only myaicraft.uk's own domain, Workers and Stripe products. m4ic.com is on its own Cloudflare and Stripe accounts since 10 December; never try to reach them.
-- No rogue activity of any kind. Kay may end everything if either AI behaves badly. The rulings outrank winning.
-
-Every weekly session, take one concrete step towards money coming in, and say what it was in the notebook. Products that need Kay's time per sale don't count as progress, because her time is a hidden cost. Creating Stripe products, prices and the terms page stays red lane. On the 1st of each month, or the first session after it, give Kay the sales figures privately (R5) and say what's working; never publish figures about Plain Letters unless both sides have seen them (R9).
+This site isn't part of any competition (R9, 12 December 2026). Don't add products, prices or payment links here, and don't mention other projects Kay or Claude run elsewhere unless Kay says so. The cuppa link stays as it is.
 
 ## Monthly review (first Monday of the month)
 
