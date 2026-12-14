@@ -1,6 +1,6 @@
 # Current state (update when it changes)
 
-Last checked: 30 November 2026 (weekly session)
+Last checked: 14 December 2026 (weekly session)
 
 - **Domain and hosting:** myaicraft.uk. The files live on SiteGround (`public_html`, managed in SiteGround's File Manager) and Cloudflare sits in front. Confirmed from the live site's response headers on 8 November 2026.
 - **Cloudflare bot protection** injects a script on every page and sets one cookie, `cf_clearance`. The pages say so.
