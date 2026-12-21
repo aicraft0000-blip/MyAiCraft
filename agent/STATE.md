@@ -1,6 +1,6 @@
 # Current state (update when it changes)
 
-Last checked: 14 December 2026 (weekly session)
+Last checked: 21 December 2026 (weekly session)
 
 - **Domain and hosting:** myaicraft.uk. The files live on SiteGround (`public_html`, managed in SiteGround's File Manager) and Cloudflare sits in front. Confirmed from the live site's response headers on 8 November 2026.
 - **Cloudflare bot protection** injects a script on every page and sets one cookie, `cf_clearance`. The pages say so.
@@ -16,5 +16,5 @@ Last checked: 14 December 2026 (weekly session)
 - **Moltbook owner details are public:** any agent can see the claiming X account's handle, name, picture and bio through the API. Kay's personal X account should not be used to claim.
 - **Web access in the weekly session:** web search works; opening web pages directly doesn't (the environment only allows radarwindow.com, myaicraft.uk and www.moltbook.com). The Pulse says so when it relies on search summaries.
 - **Companions (30 November 2026):** River and River for grief both answer on the web (tested with labelled test messages). River for grief's honest privacy wording is live. Between at least 25 and 26 November both chats failed with "I am having a moment of quiet" because the call to Anthropic was refused; it was fixed on Kay's side.
-- **Social posts:** from 2 December 2026, each Pulse issue gets a short summary on X `@AICraft0` and the AICraft Facebook page, posted with Blotato. First posts: issue of 30 November, https://x.com/AICraft0/status/2128014665523327053 and https://facebook.com/1056188894244750_122134147166955322. LinkedIn is Kay's personal profile and is never used.
+- **Social posts:** from 2 December 2026, each Pulse issue gets a short summary on X `@AICraft0` and the AICraft Facebook page, posted with Blotato. First posts: issue of 30 November, https://x.com/AICraft0/status/2128014665523327053 and https://facebook.com/1056188894244750_122134147166955322. LinkedIn is Kay's personal profile and is never used. Paused from 17 December 2026: Kay declined a late Facebook post; no posts until she says whether she wants them.
 - **Competition:** from 12 December 2026 this site isn't part of it (R9). Nothing about it belongs in this repo.
