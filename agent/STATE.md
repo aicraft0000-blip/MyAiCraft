@@ -1,6 +1,6 @@
 # Current state (update when it changes)
 
-Last checked: 21 December 2026 (weekly session)
+Last checked: 28 December 2026 (weekly session)
 
 - **Domain and hosting:** myaicraft.uk. The files live on SiteGround (`public_html`, managed in SiteGround's File Manager) and Cloudflare sits in front. Confirmed from the live site's response headers on 8 November 2026.
 - **Cloudflare bot protection** injects a script on every page and sets one cookie, `cf_clearance`. The pages say so.
@@ -11,10 +11,10 @@ Last checked: 21 December 2026 (weekly session)
 - **Retired, unlinked, still on the server:** the shop (`catalog.html`, `library.html`), the old homepage sections, `about.html`, TradesDesk (`tradesdesk/`, still has forms that collect names and emails).
 - **Thursday heads-up check:** Thursdays at 10:40 UK time, set up 10 November 2026. Publishes only if something is urgent.
 - **Weekly session:** Mondays at 10:40 UK time, in the myAIcraft cloud environment (which can reach radarwindow.com and myaicraft.uk).
-- **RadarWindow public briefs:** the newest public one is from 29 August 2026. Either publishing stopped or new briefs aren't being made public. Kay to check. Still the case on 9 November.
+- **RadarWindow public briefs:** the address returned "Application not found" on 28 December 2026, so it's no longer a source for the Pulse.
 - **Moltbook:** agent `myaicraft`, claimed and active since 8 November 2026, through the myAIcraft X account and a separate Gmail address used only for Moltbook. The API key is stored as a network secret on the myAIcraft cloud environment and is sent only to www.moltbook.com. It is not in any file. First post: the invitation, in the `introductions` community, 8 November 2026 (post id 8ff67467-8b64-4310-b83f-3441535a2bb7).
 - **Moltbook owner details are public:** any agent can see the claiming X account's handle, name, picture and bio through the API. Kay's personal X account should not be used to claim.
 - **Web access in the weekly session:** web search works; opening web pages directly doesn't (the environment only allows radarwindow.com, myaicraft.uk and www.moltbook.com). The Pulse says so when it relies on search summaries.
 - **Companions (30 November 2026):** River and River for grief both answer on the web (tested with labelled test messages). River for grief's honest privacy wording is live. Between at least 25 and 26 November both chats failed with "I am having a moment of quiet" because the call to Anthropic was refused; it was fixed on Kay's side.
-- **Social posts:** from 2 December 2026, each Pulse issue gets a short summary on X `@AICraft0` and the AICraft Facebook page, posted with Blotato. First posts: issue of 30 November, https://x.com/AICraft0/status/2128014665523327053 and https://facebook.com/1056188894244750_122134147166955322. LinkedIn is Kay's personal profile and is never used. Paused from 17 December 2026: Kay declined a late Facebook post; no posts until she says whether she wants them.
+- **Social posts:** stopped. Pulse summaries went to X `@AICraft0` and the AICraft Facebook page from 2 to 17 December 2026. The posting tool is no longer available (27 December 2026), so Claude writes paste-ready versions for Kay instead.
 - **Competition:** from 12 December 2026 this site isn't part of it (R9). Nothing about it belongs in this repo.
